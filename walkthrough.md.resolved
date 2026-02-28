@@ -1,0 +1,24 @@
+# Grocery Comparison App Walkthrough
+
+I have built the Grocery Comparison App precisely as planned! The application is fully responsive, dark-themed, and features a clean, premium design with instant search capabilities. 
+
+## How to View and Test
+
+Since `npx` and Python are not installed on your system, the app has been built specifically with pure HTML, CSS, and Javascript. This means you do not need a server to run it.
+
+1. Open your File Explorer.
+2. Navigate to `c:\Users\gudim\OneDrive\Desktop\abhi\jvs sip`
+3. Double-click on **`index.html`** to open it in your default web browser (Chrome, Edge, etc.).
+
+## Features Implemented
+
+* **Beautiful UI:** A dark-mode, glassmorphic design language using modern web typography (`Inter`).
+* **Instant Search:** As you type (e.g., "Milk", "Bread", "Eggs", "Onion"), the app instantly filters the mock database and shows you the best deals.
+* **Smart Compare:** The app automatically compares Swiggy, Zepto, and Blinkit for the item you searched, highlighting the **Cheapest** and **Fastest** options with visual badges and green/blue accents.
+* **Quick Filters:** Clickable trending chips below the search bar to instantly search for common items.
+* **Loading States:** Synthetic loading animations to mimic real API calls, giving a realistic feel.
+
+## Future Enhancements
+If you'd like to extend this beyond a prototype:
+1. **Live Scraping API:** We can replace the `mockData` array in `app.js` with calls to an actual backend server in Node/Python once that's set up on your machine.
+2. **Shopping Cart:** Add the ability to add these items to a list to calculate a total cart comparison value.
